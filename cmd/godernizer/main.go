@@ -1,6 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-// Command go-update installs the latest stable Go toolchain for the current
+// Command godernizer installs the latest stable Go toolchain for the current
 // platform, or a specific version when one is requested.
 package main
 
@@ -11,7 +11,7 @@ import (
 	"sync/atomic"
 	"syscall"
 
-	"example.com/go-update/internal/updater"
+	"example.com/godernizer/internal/updater"
 )
 
 func main() {

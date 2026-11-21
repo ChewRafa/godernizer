@@ -92,7 +92,7 @@ func parseArgs(args []string) (options, error) {
 	return opts, nil
 }
 
-const usageText = `Usage: go-update [options]
+const usageText = `Usage: godernizer [options]
 
 Checks https://go.dev/dl/ for the latest stable Go release and installs it for
 this machine's operating system and architecture.
@@ -117,8 +117,8 @@ during the swap and restored automatically if the new one cannot be put in
 place.
 
 Examples:
-  go-update --check
-  go-update
-  go-update --version 1.26.11 -y
-  go-update --goroot "$HOME/.local/go" -y
+  godernizer --check
+  godernizer
+  godernizer --version 1.26.11 -y
+  godernizer --goroot "$HOME/.local/go" -y
 `

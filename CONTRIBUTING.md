@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for taking the time to improve `go-update`.
+Thanks for taking the time to improve `godernizer`.
 
 ## Before submitting a change
 

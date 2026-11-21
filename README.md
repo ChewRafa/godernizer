@@ -1,11 +1,11 @@
-# go-update
+# godernizer
 
-`go-update` keeps the Go toolchain on a machine up to date. It checks the
+`godernizer` keeps the Go toolchain on a machine up to date. It checks the
 official <https://go.dev/dl/> release feed, selects the archive for the current
 operating system and architecture (or a pinned version), verifies the SHA-256
 checksum, and installs it with automatic rollback if the swap fails.
 
-This repository contains the Go implementation under `cmd/go-update` and
+This repository contains the Go implementation under `cmd/godernizer` and
 `internal/updater`.
 
 ## Features
@@ -36,13 +36,13 @@ not required at runtime.
 
 ```sh
 make build
-./bin/go-update --help
+./bin/godernizer --help
 ```
 
 Or run it directly:
 
 ```sh
-go run ./cmd/go-update --check
+go run ./cmd/godernizer --check
 ```
 
 ## Install
@@ -66,15 +66,15 @@ make install DESTDIR=/tmp/package-root PREFIX=/usr
 ## Usage
 
 ```sh
-go-update --check          # report only; exit 1 if an update is available
-go-update                  # ask, then install
-go-update -y               # install without confirmation
-go-update --dry-run -y     # download and verify, change nothing
-go-update --version 1.27.4 -y
-go-update --goroot "$HOME/.local/go" -y
+godernizer --check          # report only; exit 1 if an update is available
+godernizer                  # ask, then install
+godernizer -y               # install without confirmation
+godernizer --dry-run -y     # download and verify, change nothing
+godernizer --version 1.27.4 -y
+godernizer --goroot "$HOME/.local/go" -y
 ```
 
-Run `go-update --help` for the full option list.
+Run `godernizer --help` for the full option list.
 
 ### Exit codes
 
@@ -97,13 +97,13 @@ make clean      # remove build and coverage artifacts
 ```
 
 `make test` uses `gotestsum` when it is installed and falls back to `go test`.
-The module path is currently `example.com/go-update`; change it in `go.mod` and
-the import in `cmd/go-update/main.go` if you publish the project elsewhere.
+The module path is currently `example.com/godernizer`; change it in `go.mod` and
+the import in `cmd/godernizer/main.go` if you publish the project elsewhere.
 
 ## Project layout
 
 ```text
-cmd/go-update/       command entry point
+cmd/godernizer/       command entry point
 internal/updater/    CLI, platform detection, release selection, download,
                      verification, extraction, install, and rollback
 ```

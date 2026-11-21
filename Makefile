@@ -2,8 +2,8 @@
 
 SHELL := /bin/sh
 
-BINARY    := go-update
-CMD       := ./cmd/go-update
+BINARY    := godernizer
+CMD       := ./cmd/godernizer
 BIN_DIR   := bin
 DIST_DIR  := dist
 COVERAGE  := coverage.out
@@ -30,7 +30,7 @@ help: ## Show this help
 
 all: build ## Build the binary
 
-build: ## Build bin/go-update
+build: ## Build bin/godernizer
 	@mkdir -p $(BIN_DIR)
 	$(GO) build $(BUILDFLAGS) -o $(BIN_DIR)/$(BINARY) $(CMD)
 

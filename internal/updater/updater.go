@@ -34,7 +34,7 @@ type updater struct {
 	staging string
 }
 
-// Run executes go-update and returns its process exit code.
+// Run executes godernizer and returns its process exit code.
 func Run(ctx context.Context, args []string, stdin io.Reader, stdout, stderr io.Writer) int {
 	opts, err := parseArgs(args)
 	if errors.Is(err, errHelp) {
@@ -254,7 +254,7 @@ func canWriteDirectory(dir string) bool {
 			if !info.IsDir() {
 				return false
 			}
-			file, err := os.CreateTemp(dir, ".go-update-write-*")
+			file, err := os.CreateTemp(dir, ".godernizer-write-*")
 			if err != nil {
 				return false
 			}

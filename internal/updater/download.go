@@ -95,7 +95,7 @@ func (u *updater) fetchReleases(ctx context.Context, url string) ([]release, err
 		if err != nil {
 			return permanent(fmt.Errorf("create metadata request: %w", err))
 		}
-		req.Header.Set("User-Agent", "go-update/1.0")
+		req.Header.Set("User-Agent", "godernizer/1.0")
 
 		resp, err := u.client.Do(req)
 		if err != nil {
@@ -140,7 +140,7 @@ func (u *updater) downloadAttempt(ctx context.Context, url, dest string, size in
 	if err != nil {
 		return permanent(fmt.Errorf("create archive request: %w", err))
 	}
-	req.Header.Set("User-Agent", "go-update/1.0")
+	req.Header.Set("User-Agent", "godernizer/1.0")
 
 	resp, err := u.client.Do(req)
 	if err != nil {
