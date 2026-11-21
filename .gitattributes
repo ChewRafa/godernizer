@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+*.go text eol=lf
+Makefile text eol=lf
+LICENSE text
+*.tar.gz binary
+*.zip binary

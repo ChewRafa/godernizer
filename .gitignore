@@ -1,0 +1,25 @@
+# Build output
+/bin/
+/dist/
+/go-update
+*.exe
+
+# Test and coverage artifacts
+/coverage.out
+*.test
+*.prof
+
+# Downloaded Go toolchain archives
+go*.tar.gz
+*.zip
+
+# Go workspace files
+go.work
+go.work.sum
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
